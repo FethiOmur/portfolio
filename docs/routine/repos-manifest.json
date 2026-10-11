@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-04T10:35:27Z",
+  "generated_at": "2026-10-11T10:49:55Z",
   "owner": "FethiOmur",
   "repos": [
     {
@@ -12,9 +12,9 @@
       "private": false,
       "archived": false,
       "created_at": "2025-09-07T17:05:30Z",
-      "pushed_at": "2026-10-04T05:25:23Z",
-      "updated_at": "2026-08-15T17:35:48Z",
-      "stargazers_count": 1,
+      "pushed_at": "2026-10-11T05:17:43Z",
+      "updated_at": "2026-10-09T17:17:44Z",
+      "stargazers_count": 0,
       "contributors": [
         {
           "login": "FethiOmur",
@@ -35,13 +35,13 @@
       "private": false,
       "archived": false,
       "created_at": "2026-07-29T22:33:09Z",
-      "pushed_at": "2026-10-01T09:15:49Z",
-      "updated_at": "2026-10-01T09:15:59Z",
+      "pushed_at": "2026-10-08T23:23:21Z",
+      "updated_at": "2026-10-08T23:23:25Z",
       "stargazers_count": 0,
       "contributors": [
         {
           "login": "FethiOmur",
-          "contributions": 89
+          "contributions": 91
         }
       ],
       "top_contributor_login": "FethiOmur",
@@ -58,8 +58,8 @@
       "private": false,
       "archived": false,
       "created_at": "2025-08-25T01:36:23Z",
-      "pushed_at": "2026-09-27T10:00:43Z",
-      "updated_at": "2026-09-27T10:00:46Z",
+      "pushed_at": "2026-10-04T10:35:29Z",
+      "updated_at": "2026-10-04T10:35:32Z",
       "stargazers_count": 0,
       "contributors": [
         {
@@ -72,11 +72,11 @@
         },
         {
           "login": "github-actions[bot]",
-          "contributions": 4
+          "contributions": 5
         }
       ],
       "top_contributor_login": "FethiOmur",
-      "top_contributor_share": 0.8305,
+      "top_contributor_share": 0.8167,
       "is_owner_majority": true
     },
     {
@@ -119,29 +119,6 @@
         {
           "login": "FethiOmur",
           "contributions": 2
-        }
-      ],
-      "top_contributor_login": "FethiOmur",
-      "top_contributor_share": 1.0,
-      "is_owner_majority": true
-    },
-    {
-      "name": "theFacultyDemo",
-      "full_name": "FethiOmur/theFacultyDemo",
-      "html_url": "https://github.com/FethiOmur/theFacultyDemo",
-      "description": null,
-      "language": "Dart",
-      "topics": [],
-      "private": false,
-      "archived": false,
-      "created_at": "2025-12-22T00:59:03Z",
-      "pushed_at": "2025-12-22T01:37:41Z",
-      "updated_at": "2025-12-22T01:37:45Z",
-      "stargazers_count": 0,
-      "contributors": [
-        {
-          "login": "FethiOmur",
-          "contributions": 4
         }
       ],
       "top_contributor_login": "FethiOmur",
